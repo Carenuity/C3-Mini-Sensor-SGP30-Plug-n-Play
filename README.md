@@ -1,6 +1,10 @@
 # Carenuity SGP30 Piggyback Adapter (V1.1)
 
-![image alt](https://raw.githubusercontent.com/0mollo/Carenuity-SGP30-Piggyback/refs/heads/main/GY-SGP30%20Adapter%20top%20view.png) | ![image alt](https://github.com/0mollo/Carenuity-SGP30-Piggyback/blob/main/GY-SGP30%20Adapter%20bottom%20view.png)
+<p>
+  <img src="./GY-SGP30%20Adapter%20top%20view.png" alt="GY-SGP30 Adapter top view" width="48%" />
+  <img src="./GY-SGP30%20Adapter%20bottom%20view.png" alt="GY-SGP30 Adapter bottom view" width="48%" />
+</p>
+
 
 Carenuity ecosystem plug-and-play adapter for the SGP30 Air Quality Sensor module.
 
@@ -28,11 +32,11 @@ This adapter provides:
 | Parameter | Value |
 |------------|--------|
 | Operating Voltage | 3.3V |
-| Communication | I2C |
+| Interface | I2C, fixed address `0x58` |
 | Logic Level | 3.3V |
 | Pull-up Resistors | Not included |
 | I2C Address | Determined by SGP30 module |
-| PCB Version | V1.1 |
+| PCB Version | V1.2 |
 
 
 
@@ -56,22 +60,23 @@ This adapter provides:
 | Mount Type | Through-hole headers |
 | Module Interface | 4-pin vertical header |
 | Branding | Carenuity Ecosystem |
-| Version | V1.1 |
 
 
 
 ##  Typical Wiring (ESP8266 C3 Mini)
 
-| SGP30 | D1 Mini |
-|--------|---------|
-| VIN | 3V3 |
-| GND | GND |
-| SCL | D1 |
-| SDA | D2 |
+| SGP30 | D1 Mini | C3- Mini |
+|--------|---------|---------|
+| VIN | 3V3 | 3V3 |
+| GND | GND | GND |
+| SCL | D1 | GPIO10 |
+| SDA | D2 | GPIO8 |
 
 ## File Schematics
+[GY-SGP30 Adapter Schematic](./GY-SGP30%20Adapter.pdf)
 
-[See](https://github.com/0mollo/Carenuity-SGP30-Piggyback/blob/main/GY-SGP30%20Adapter.pdf)
+## Example Usage
+SGP30 adapter with a C3 Mini and a 0.96" OLED showing a live VOC & eCO2 Index reading.
 
 ##  Arduino Example Code
 
