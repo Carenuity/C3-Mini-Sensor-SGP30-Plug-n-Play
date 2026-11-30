@@ -1,4 +1,4 @@
-# Carenuity SGP30 Piggyback Adapter (V1.1)
+# Carenuity SGP30 Piggyback Adapter
 
 <p>
   <img src="./GY-SGP30%20Adapter%20top%20view.png" alt="GY-SGP30 Adapter top view" width="48%" />
@@ -27,41 +27,25 @@ This adapter provides:
 - Carenuity branded ecosystem module
 
 
-##  Electrical Specifications
+## Specifications
 
 | Parameter | Value |
 |------------|--------|
-| Operating Voltage | 3.3V |
-| Interface | I2C, fixed address `0x58` |
-| Logic Level | 3.3V |
-| Pull-up Resistors | Not included |
-| I2C Address | Determined by SGP30 module |
+| Sensor | Sensirion SGP30 (GY-SGP30 module) |
+| Output | VOC index & eCO2 |
+| Interface | I²C, fixed address `0x58`  |
+| Supply and logic level | 3.3V |
+| Compatible boards | ESP8266 (D1 Mini), ESP32-C3 Mini, other 3.3V boards |
 | PCB Version | V1.2 |
 
-
-
-
-### SGP30 Module Header (4-Pin)
+### SGP30 Sensor Module Pins
 
 | Pin | Function |
 |------|----------|
 | VIN  | 3.3V |
 | GND  | Ground |
-| SCL  | I2C Clock |
-| SDA  | I2C Data |
-
-
-
-##  PCB Mechanical Specifications
-
-| Parameter | Value |
-|------------|--------|
-| Form Factor | C3 Mini Shield Compatible |
-| Mount Type | Through-hole headers |
-| Module Interface | 4-pin vertical header |
-| Branding | Carenuity Ecosystem |
-
-
+| SCL  | I²C data Clock |
+| SDA  | I²C dataData |
 
 ##  Typical Wiring (ESP8266 C3 Mini)
 
@@ -76,7 +60,22 @@ This adapter provides:
 [GY-SGP30 Adapter Schematic](./GY-SGP30%20Adapter.pdf)
 
 ## Example Usage
-SGP30 adapter with a C3 Mini and a 0.96" OLED showing a live VOC & eCO2 Index reading.
+SGP30 adapter with a C3 Mini and a 0.96" OLED showing a live VOC Index & eCO2 reading.
+
+![SGP30 adapter with a C3 Mini and a 0.96" OLED showing a live VOC Index & eCO2 reading.](./SGP30%20C3%20Mini%20OLED%20Display%20Example.jpeg)
+
+
+# Applications 
+- Indoor air quality (IAQ) monitoring
+- Smart home applications
+- HVAC automation
+- IoT and electronics prototyping
+
+# Sensirion support files
+[Sensirion SGP30 Datasheet](https://sensirion.com/media/documents/984E0DD5/61644B8B/Sensirion_Gas_Sensors_Datasheet_SGP30.pdf)
+
+## License
+[MIT License](./LICENSE)
 
 ##  Arduino Example Code
 
