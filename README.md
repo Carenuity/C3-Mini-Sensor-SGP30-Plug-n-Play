@@ -64,6 +64,7 @@ SGP30 adapter with a C3 Mini and a 0.96" OLED showing a live VOC Index & eCO2 re
 
 ![SGP30 adapter with a C3 Mini and a 0.96" OLED showing a live VOC Index & eCO2 reading.](./SGP30%20C3%20Mini%20OLED%20Display%20Example.jpeg)
 
+[Get SGP30, C3-Mini & OLED Display Example Code here](https://github.com/Chumba4209/SGP30_/blob/main/src/main.cpp)
 
 # Applications 
 - Indoor air quality (IAQ) monitoring
